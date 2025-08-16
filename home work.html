@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="background-color.css">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0;
+            height: 100vh;
+            background-color: blue;
+            display: flex;
+            justify-content: center;/* จัดแนวนอน     */
+            align-items: center;/*    จัดแนวตั้ง    */
+            font-family: sans-serif;
+        }
+        .box{
+            text-align: center;
+            background-color: #DAB1DA;
+            padding: 30px;
+            border-radius: 10px ;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+            width: 300px;
+        }
+        input, select{
+            font-size: 20px;
+            padding: 10px;
+            margin: 15px;
+            width: 80%;
+            box-sizing: border-box;
+        }
+        h1{
+            color: white;
+            margin-bottom: 20px;
+        }
+        #result{
+            margin-top: 20px;
+            font-size: 24px;
+            color: white;
+            min-height: 30px;
+        }
+    </style>
+</head>
+<body style="background-color:#0D98BA;">
+    
+        <div class="box">
+            <h1 style="color: whitesmoke;" >เครืองคิดเลขนาจา</h1>
+            <div>    
+    
+            <div>
+            <input id="num1" type="number">
+            <select id="operator">
+            <option value="+">+</option>
+            <option value="-">-</option>
+            <option value="*">*</option>
+            <option value="/">/</option>
+             </select>
+             <input id="num2" type="number">
+            </div>
+
+
+            <div>
+            <button onclick="calculate()">แสดงผลลัพธ์</button>
+            </div>
+
+            <div id="result"></div>
+    </div>
+    <script src="homework.js"></script>
+</body>
+</html>
